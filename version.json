@@ -1,16 +1,18 @@
 {
-  "version": "5.5.4",
-  "versionCode": 554,
-  "releaseDate": "26/11/2026",
-  "title": "Trợ lý CSDL v5.5.4 • Sửa lũy kế tiết PPCT",
+  "version": "5.6.1",
+  "versionCode": 561,
+  "releaseDate": "28/11/2026",
+  "title": "Trợ Lý Tự Động CSDL v5.6.1 🌻 Hoa Mặt Trời & Nắng Vàng",
   "changelog": [
-    "Sửa lỗi tuần 13 lặp lại số tiết PPCT của tuần 11 sau khi đổi thời khóa biểu.",
-    "Tiếp nối số tiết theo từng môn và lớp. Đã đối chiếu 15 tiết từ lịch báo giảng THCS Đăk Ơ.",
-    "Tách kiểm tra phiên bản tiện ích khỏi đồng bộ dữ liệu thời khóa biểu."
+    "Khắc phục triệt để lỗi số PPCT lặp lại mốc tuần cũ: tự động đọc ngược CSDL để lấy số tiết thực tế đã lưu và nối tiếp chính xác.",
+    "Bảo vệ vùng an toàn (Whitelisting): chỉ chạy ở trang Đăng nhập và Khai báo LBG, tuyệt đối không can thiệp hay cản trở trang Nhập điểm.",
+    "Tùy biến nạp thời khóa biểu mới từ file Excel hoặc PDF có chữ với độ tin cậy cao, tự phân tích bảng ngang/dọc và so khớp tên.",
+    "Tự động nhận diện tuần đầu HK1 (bắt đầu tiết 1) và tuần đầu HK2 (để trống và nhắc nhở trực quan).",
+    "Giao diện Popup Accordion chuẩn mực Hoa Mặt Trời, hỗ trợ Chế độ Tối (Dark Mode) và công tắc Bật/Tắt tổng."
   ],
   "downloadUrls": {
-    "dakoZip": "https://hungcnfree.github.io/lbg-dongnai/TRO_LY_CSDL_NOI_BO_THCS_DAK_O_v5.5.4.zip",
-    "dakoZipFallback": "https://raw.githubusercontent.com/hungcnfree/lbg-dongnai/main/TRO_LY_CSDL_NOI_BO_THCS_DAK_O_v5.5.4.zip",
+    "dakoZip": "https://hungcnfree.github.io/lbg-dongnai/TRO_LY_CSDL_NOI_BO_THCS_DAK_O_v5.6.1.zip",
+    "dakoZipFallback": "https://raw.githubusercontent.com/hungcnfree/lbg-dongnai/main/TRO_LY_CSDL_NOI_BO_THCS_DAK_O_v5.6.1.zip",
     "rawVersion": "https://raw.githubusercontent.com/hungcnfree/lbg-dongnai/main/version.json"
   }
 }
