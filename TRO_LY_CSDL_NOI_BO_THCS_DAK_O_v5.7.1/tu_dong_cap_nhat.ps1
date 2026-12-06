@@ -1,4 +1,5 @@
-﻿# -*- coding: utf-8 -*-
+﻿[Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+# -*- coding: utf-8 -*-
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 $versionUrl = "https://raw.githubusercontent.com/hungcnfree/lbg-dongnai/main/version.json?t=" + [DateTimeOffset]::UtcNow.ToUnixTimeSeconds()
 $tempZip = Join-Path $env:TEMP "csdl_dako_update.zip"
