@@ -1,0 +1,86 @@
+{
+  "manifest_version": 3,
+  "name": "Trợ Lý CSDL - THCS Đăk Ơ",
+  "version": "5.7.1",
+  "description": "Tự động điền đăng nhập và nạp lịch báo giảng cho giáo viên trường THCS Đăk Ơ. Đọc thời khóa biểu từ Excel và PDF. Chỉ chạy ở trang Đăng nhập và trang Khai báo lịch báo giảng.",
+  "author": "Thầy Nông Văn Hùng & Cộng đồng AI Giáo dục Đồng Nai",
+  "permissions": [
+    "storage",
+    "alarms"
+  ],
+  "host_permissions": [
+    "*://truong.dongnai.edu.vn/*",
+    "https://raw.githubusercontent.com/*",
+    "https://hungcnfree.github.io/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Trợ Lý CSDL THCS Đăk Ơ",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://truong.dongnai.edu.vn/Login.aspx*",
+        "*://truong.dongnai.edu.vn/login.aspx*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    },
+    {
+      "matches": [
+        "*://truong.dongnai.edu.vn/ThoiKhoaBieu/*/KhaiBaoLichBaoGiang.aspx*"
+      ],
+      "js": [
+        "xlsx.mini.min.js",
+        "template_lbg_base64.js",
+        "default_school_tkb.js",
+        "lbg_excel_engine.js",
+        "content.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    },
+    {
+      "matches": [
+        "*://truong.dongnai.edu.vn/*KhaiBaoLichBaoGiangTuExcel*"
+      ],
+      "js": [
+        "import_frame.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "page_bridge.js",
+        "icons/icon16.png",
+        "icons/icon32.png",
+        "icons/icon48.png",
+        "icons/icon128.png"
+      ],
+      "matches": [
+        "*://truong.dongnai.edu.vn/*"
+      ]
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
