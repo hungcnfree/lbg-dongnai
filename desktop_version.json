@@ -1,12 +1,12 @@
 {
-  "version": "5.9.0",
-  "title": "Trợ Lý Giáo Viên - Workspace v5.9.0",
+  "version": "6.0.0",
+  "title": "Trợ Lý Giáo Viên - Workspace v6.0.0",
   "notes": [
-    "Bố cục 4 Slide tràn viền với cột điều hướng dọc bên trái (Tài liệu, Lịch dạy & Ghi chú, Bảng điều khiển, Hướng dẫn sử dụng)",
-    "Giữ nguyên dải lối tắt đầu trang và gộp thanh điều khiển cửa sổ gọn gàng",
-    "Hiển thị tên bài và tiết PPCT ở Lịch dạy Hôm nay & Ngày mai, nút Xuất PDF nổi bật cho Word",
-    "Sửa lỗi kéo thả chữ ký vào file PDF trên trang Sổ ký duyệt"
+    "Mới v6.0.0: Nạp Kế hoạch giáo dục (.docx, .xlsx, .pdf) 1 lần duy nhất, lưu cục bộ vĩnh viễn trên máy",
+    "Tự động đồng bộ tên bài học & tiết PPCT lên Lịch dạy Hôm nay / Ngày mai và Tài liệu Word/PowerPoint",
+    "Bố cục 4 Slide tràn viền với cột điều hướng dọc bên trái (thêm Slide 4 Hướng dẫn sử dụng)",
+    "Nút Xuất PDF nổi bật cho Word & sửa lỗi kéo thả chữ ký PDF trên trang Sổ ký duyệt"
   ],
-  "setupUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-5.9.0.exe",
-  "downloadUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-5.9.0.exe"
+  "setupUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.0.0.exe",
+  "downloadUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.0.0.exe"
 }
