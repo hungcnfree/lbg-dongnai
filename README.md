@@ -17,7 +17,7 @@
 ## Điểm mới v5.5.4
 
 - Giữ mốc PPCT khi đổi thời khóa biểu để số tiết tiếp nối theo từng môn và lớp.
-- Đã đối chiếu 15 tiết tuần 13 bằng hai thời khóa biểu gốc của THCS Đăk Ơ.
+- Đã đối chiếu chuẩn 15 tiết/tuần theo thời khóa biểu thực tế.
 - Nếu đã cài tiện ích, chạy `CAP_NHAT_TU_DONG.bat` trong thư mục đang dùng, rồi bấm **Tải lại** tại `chrome://extensions`. Nút đồng bộ trong popup dùng để tải dữ liệu TKB.
 
 ---
@@ -80,7 +80,7 @@ lbg-dongnai/
 1. Tải và giải nén file ZIP, nhấp đúp vào file **`CAI_DAT_TIEN_ICH_CHROME.bat`**.  
    *(Chương trình sẽ tự động sao chép đường dẫn thư mục `chrome_extension` vào Clipboard và mở sẵn trang quản lý tiện ích `chrome://extensions` trên Chrome).*
 2. Tại trang `chrome://extensions`, bật công tắc **"Chế độ dành cho nhà phát triển"** ở góc trên cùng bên phải. Bấm nút **"Tải tiện ích đã giải nén"** ở góc trên bên trái ➔ Dán đường dẫn hoặc chọn thư mục `chrome_extension`.
-3. Bấm vào biểu tượng Tiện ích (🧩) trên thanh công cụ Chrome ➔ Ghim 📌 Trợ Lý CSDL ➔ Mở tiện ích, chọn **Tên Thầy/Cô** (trong danh sách 60 giáo viên toàn trường Đăk Ơ), nhập SĐT + Mật khẩu CSDL ➔ Bấm **💾 Lưu Cấu Hình Của Tôi**.
+3. Bấm vào biểu tượng Tiện ích (🧩) trên thanh công cụ Chrome ➔ Ghim 📌 Trợ Lý CSDL ➔ Mở tiện ích, chọn **Tên Thầy/Cô** (sau khi nạp TKB trường), nhập SĐT + Mật khẩu CSDL ➔ Bấm **💾 Lưu Cấu Hình Của Tôi**.
 
 ---
 
