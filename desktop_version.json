@@ -1,11 +1,11 @@
 {
-  "version": "6.0.1",
-  "title": "Trợ Lý Giáo Viên - Workspace v6.0.1",
+  "version": "6.1.0",
+  "title": "Trợ Lý Giáo Viên - Workspace v6.1.0",
   "notes": [
-    "Mở rộng chiều cao thẻ Nạp thời khóa biểu sát gần chân trang để xem nhiều tiết hơn",
-    "Mở rộng bộ đọc Kế hoạch giáo dục (.docx, .xlsx) cho mọi môn và khối lớp (1–12)",
-    "Giữ nguyên bố cục 4 Slide tràn viền, cột điều hướng dọc bên trái & tự động bật hộp thoại cập nhật"
+    "Kiểm định KHGĐ 2 bước: nhận diện tên giáo viên cục bộ trước khi phân tích AI & tự sửa nhảy tuần/PPCT nhẹ",
+    "Lịch của tôi chia 4 tab: Tuần hiện tại, Tuần sau, Học kỳ hiện tại, Cả năm (KHGĐ)",
+    "Ẩn thanh dấu trang mặc định để mở rộng không gian hiển thị, gộp 1 dòng trạng thái & lưới đồng nghiệp nhiều cột"
   ],
-  "setupUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.0.1.exe",
-  "downloadUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.0.1.exe"
+  "setupUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.1.0.exe",
+  "downloadUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.1.0.exe"
 }
