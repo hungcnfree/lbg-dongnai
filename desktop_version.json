@@ -2,9 +2,9 @@
   "version": "5.9.0",
   "title": "Trợ Lý Giáo Viên - Workspace v5.9.0",
   "notes": [
-    "Giao diện 3 slide trượt toàn màn hình (mở mặc định Slide 2 - Lịch dạy & Ghi chú)",
-    "Thanh điều hướng tab dọc cố định bên trái và gộp nút điều khiển cửa sổ gọn gàng",
-    "Hiển thị tên bài và tiết PPCT ở Lịch dạy Hôm nay & Ngày mai",
+    "Bố cục 4 Slide tràn viền với cột điều hướng dọc bên trái (Tài liệu, Lịch dạy & Ghi chú, Bảng điều khiển, Hướng dẫn sử dụng)",
+    "Giữ nguyên dải lối tắt đầu trang và gộp thanh điều khiển cửa sổ gọn gàng",
+    "Hiển thị tên bài và tiết PPCT ở Lịch dạy Hôm nay & Ngày mai, nút Xuất PDF nổi bật cho Word",
     "Sửa lỗi kéo thả chữ ký vào file PDF trên trang Sổ ký duyệt"
   ],
   "setupUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-5.9.0.exe",
