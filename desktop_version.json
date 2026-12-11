@@ -1,11 +1,11 @@
 {
-  "version": "6.2.0",
-  "title": "Trợ Lý Giáo Viên - Workspace v6.2.0",
+  "version": "6.2.1",
+  "title": "Trợ Lý Giáo Viên - Workspace v6.2.1",
   "notes": [
-    "Tích hợp lõi Agent AI cục bộ (SQLite + FTS5) hỗ trợ đồng bộ 2 chiều với Gemini API (Google AI Studio miễn phí), 9Router và Hermes Gateway, mã hóa Key bằng Windows DPAPI",
-    "Dữ liệu đệm Lớp chủ nhiệm cô lập theo Năm học + Lớp (nạp Excel/CSV cục bộ 0 token), tra cứu siêu tốc SĐT phụ huynh, chính sách và hỗ trợ đọc thụ động nhóm Zalo theo Whitelist",
-    "Thêm nút Kho AI trên Trang chủ (NotebookLM, Gemini, AI Studio, ChatGPT, Claude, Canva) và kích hoạt nhanh API Key 2 nhịp ngay sau cài đặt"
+    "Tự động hóa luồng Zalo Web → Gemini API / 9Router → SQLite: lọc thông tin liên quan trực tiếp/gián tiếp tới giáo viên, tự lưu Sổ việc và báo tóm tắt ngay vào khung Chat",
+    "Tự động giám sát thư mục Downloads & Zalo Received Files phát hiện tệp TKB/KHGĐ/Chủ nhiệm mới; cấu trúc lại thanh bên thành 2 tab chính: Trợ lý nội tại & Chat Gemini",
+    "Giữ nguyên cơ chế tự động lưu nick/mật khẩu theo trang web chuẩn Chrome (hộp hỏi Lưu mật khẩu & Sổ mật khẩu mã hóa Windows DPAPI), nút Kho AI Trang chủ và kích hoạt API Key 2 nhịp"
   ],
-  "setupUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.2.0.exe",
-  "downloadUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.2.0.exe"
+  "setupUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.2.1.exe",
+  "downloadUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.2.1.exe"
 }
