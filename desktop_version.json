@@ -1,11 +1,11 @@
 {
-  "version": "6.1.0",
-  "title": "Trợ Lý Giáo Viên - Workspace v6.1.0",
+  "version": "6.2.0",
+  "title": "Trợ Lý Giáo Viên - Workspace v6.2.0",
   "notes": [
-    "Kiểm định KHGĐ 2 bước: nhận diện tên giáo viên cục bộ trước khi phân tích AI & tự sửa nhảy tuần/PPCT nhẹ",
-    "Lịch của tôi chia 4 tab: Tuần hiện tại, Tuần sau, Học kỳ hiện tại, Cả năm (KHGĐ)",
-    "Ẩn thanh dấu trang mặc định để mở rộng không gian hiển thị, gộp 1 dòng trạng thái & lưới đồng nghiệp nhiều cột"
+    "Tích hợp lõi Agent AI cục bộ (SQLite + FTS5) hỗ trợ đồng bộ 2 chiều với Gemini API (Google AI Studio miễn phí), 9Router và Hermes Gateway, mã hóa Key bằng Windows DPAPI",
+    "Dữ liệu đệm Lớp chủ nhiệm cô lập theo Năm học + Lớp (nạp Excel/CSV cục bộ 0 token), tra cứu siêu tốc SĐT phụ huynh, chính sách và hỗ trợ đọc thụ động nhóm Zalo theo Whitelist",
+    "Thêm nút Kho AI trên Trang chủ (NotebookLM, Gemini, AI Studio, ChatGPT, Claude, Canva) và kích hoạt nhanh API Key 2 nhịp ngay sau cài đặt"
   ],
-  "setupUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.1.0.exe",
-  "downloadUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.1.0.exe"
+  "setupUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.2.0.exe",
+  "downloadUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.2.0.exe"
 }
