@@ -1,11 +1,11 @@
 {
-  "version": "6.2.6",
-  "title": "Trợ Lý Giáo Viên - Workspace v6.2.6",
+  "version": "6.2.7",
+  "title": "Trợ Lý Giáo Viên - Workspace v6.2.7",
   "notes": [
-    "Sửa triệt để bố cục cửa sổ Đối chiếu KHGĐ ↔ Bài giảng & Giáo án (mở rộng thoáng 860px, không bị bóp cột danh sách ứng viên bên phải)",
-    "Bổ sung hộp dán nhanh Gemini API Key (AIza...) ngay trong cửa sổ Đối chiếu kèm nút Lưu & Phân xử ngay, nút mở Google AI Studio lấy mã miễn phí và tự dự phòng model Gemini",
-    "Kế thừa đầy đủ v6.2.5: trình duyệt WebView2 tải mọi tệp vào Downloads kèm nút Mở thư mục trên thanh địa chỉ, đọc vân tay nội dung Slide/Word lưu SQLite 0 token"
+    "Thêm nút Nhập mật khẩu từ Chrome/Edge (.csv) ngay trong Sổ lưu mật khẩu (🔑), đọc 100% cục bộ và mã hóa DPAPI để tự động điền trên mọi trang web",
+    "Bổ sung nút Tải xuống chuẩn Chrome (⬇️) ngay trên thanh địa chỉ với hiệu ứng vòng nhịp khi đang tải, hiệu ứng nảy + chấm xanh khi xong và danh sách thả xuống mở tệp / mở thư mục",
+    "Tối ưu định danh trình duyệt chuẩn Chrome 134 cho đăng nhập Google mượt mà và thêm mục Mã Gemini API cá nhân ngay trong 3. Bảng điều khiển"
   ],
-  "setupUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.2.6.exe",
-  "downloadUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.2.6.exe"
+  "setupUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.2.7.exe",
+  "downloadUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.2.7.exe"
 }
