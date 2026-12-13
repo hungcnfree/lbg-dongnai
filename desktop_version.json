@@ -1,11 +1,11 @@
 {
-  "version": "6.2.4",
-  "title": "Trợ Lý Giáo Viên - Workspace v6.2.4",
+  "version": "6.2.5",
+  "title": "Trợ Lý Giáo Viên - Workspace v6.2.5",
   "notes": [
-    "Đọc vân tay nội dung bên trong Slide (.pptx) và Giáo án (.docx) bằng Rust lưu SQLite (0 token): trích tiêu đề trang bìa, bố cục đề mục, số Bài/Chủ đề/Tuần/Tiết PPCT",
-    "Bộ đối chiếu KHGĐ ↔ Tài liệu 3 tầng (thang 100 điểm: Số bài/Tuần/Tiết · Tiêu đề · Bố cục) kèm AI phân xử Tầng 3 và Ghim đúng bài 1 chạm",
-    "Nâng cấp màn hình Lịch dạy & Cả năm (KHGĐ): thanh hiệu chỉnh Tuần hiện tại 1 chạm, thẻ tiết thông minh 2 tầng hiện Slide + Giáo án và cửa sổ so sánh trực quan"
+    "Sửa triệt để lỗi trình duyệt tích hợp không tải được tệp xuống: gắn bộ xử lý on_download cho mọi tab WebView2 (Zalo, CSDL, Google Drive, GitHub...), tự lưu vào thư mục Downloads, giải mã tên tiếng Việt và chống ghi đè",
+    "Thêm nút trạng thái tải tệp ngay trên thanh địa chỉ (✓ Đã tải · 📂 Mở thư mục) luôn hiển thị kể cả khi đang mở tab web + thông báo Windows",
+    "Kế thừa đầy đủ v6.2.4: Đối chiếu KHGĐ ↔ Slide (.pptx) & Giáo án (.docx) 3 tầng lưu SQLite, thanh hiệu chỉnh Tuần 1 chạm, AI phân xử Tầng 3 và Ghim bài"
   ],
-  "setupUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.2.4.exe",
-  "downloadUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.2.4.exe"
+  "setupUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.2.5.exe",
+  "downloadUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.2.5.exe"
 }
