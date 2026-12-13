@@ -1,11 +1,11 @@
 {
-  "version": "6.2.2",
-  "title": "Trợ Lý Giáo Viên - Workspace v6.2.2",
+  "version": "6.2.3",
+  "title": "Trợ Lý Giáo Viên - Workspace v6.2.3",
   "notes": [
-    "Cải tiến cửa sổ Chào mừng sau cài đặt: bắt buộc điền đủ thông tin tài khoản ở Bước 1, mặc định bật Tự động khởi động cùng Windows & Giữ đăng nhập, bỏ bước nạp TKB thủ công",
-    "Bước 2 mới — Mở Gemini API thông minh: tạm ẩn popup không khóa giao diện khi mở Google AI Studio, tự động phát hiện mã API Key (AIza...) ngay khi bấm Copy và bật màn hình hoàn tất",
-    "Đầy đủ tính năng v6.2.1: Zalo → Gemini API / 9Router → SQLite tự động, Dữ liệu đệm Lớp chủ nhiệm theo Năm học (0 token), Thanh bên 2 tab, Nút Kho AI và Lưu mật khẩu chuẩn Chrome"
+    "Sửa triệt để thanh hướng dẫn lấy mã Gemini không bị WebView2 đè, bổ sung nút Dùng thử trước ở Onboarding Bước 1 và thuần Việt hóa thuật ngữ giao diện",
+    "Thanh bên Trợ lý xuyên suốt mọi màn hình, phẳng hóa 1 hàng 4 tab gọn gàng, hỗ trợ nút mở rộng 340px ↔ 480px",
+    "Thêm nút 1 chạm Theo dõi nhóm Zalo đang mở (lọc tin nhắn thông minh trước khi gọi AI), đồng bộ Nhắc hẹn vào Sổ việc SQLite và Sao lưu/Khôi phục dữ liệu (.zip) bảo mật không kèm mật khẩu"
   ],
-  "setupUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.2.2.exe",
-  "downloadUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.2.2.exe"
+  "setupUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.2.3.exe",
+  "downloadUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.2.3.exe"
 }
