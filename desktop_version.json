@@ -1,11 +1,11 @@
 {
-  "version": "6.2.3",
-  "title": "Trợ Lý Giáo Viên - Workspace v6.2.3",
+  "version": "6.2.4",
+  "title": "Trợ Lý Giáo Viên - Workspace v6.2.4",
   "notes": [
-    "Sửa triệt để thanh hướng dẫn lấy mã Gemini không bị WebView2 đè, bổ sung nút Dùng thử trước ở Onboarding Bước 1 và thuần Việt hóa thuật ngữ giao diện",
-    "Thanh bên Trợ lý xuyên suốt mọi màn hình, phẳng hóa 1 hàng 4 tab gọn gàng, hỗ trợ nút mở rộng 340px ↔ 480px",
-    "Thêm nút 1 chạm Theo dõi nhóm Zalo đang mở (lọc tin nhắn thông minh trước khi gọi AI), đồng bộ Nhắc hẹn vào Sổ việc SQLite và Sao lưu/Khôi phục dữ liệu (.zip) bảo mật không kèm mật khẩu"
+    "Đọc vân tay nội dung bên trong Slide (.pptx) và Giáo án (.docx) bằng Rust lưu SQLite (0 token): trích tiêu đề trang bìa, bố cục đề mục, số Bài/Chủ đề/Tuần/Tiết PPCT",
+    "Bộ đối chiếu KHGĐ ↔ Tài liệu 3 tầng (thang 100 điểm: Số bài/Tuần/Tiết · Tiêu đề · Bố cục) kèm AI phân xử Tầng 3 và Ghim đúng bài 1 chạm",
+    "Nâng cấp màn hình Lịch dạy & Cả năm (KHGĐ): thanh hiệu chỉnh Tuần hiện tại 1 chạm, thẻ tiết thông minh 2 tầng hiện Slide + Giáo án và cửa sổ so sánh trực quan"
   ],
-  "setupUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.2.3.exe",
-  "downloadUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.2.3.exe"
+  "setupUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.2.4.exe",
+  "downloadUrl": "https://hungcnfree.github.io/lbg-dongnai/downloads/TroLyGiaoVienDongNai-Workspace-Setup-6.2.4.exe"
 }
